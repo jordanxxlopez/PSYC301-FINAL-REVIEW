@@ -1,0 +1,371 @@
+{
+  "status": "passed",
+  "clips": [
+    {
+      "id": "sperling-whole",
+      "file": "psyc301-videos/clips/sperling-whole.mp4",
+      "duration": 5.0,
+      "width": 960,
+      "height": 600,
+      "sha256": "695af5b1a138ce1ffbda6507ef7777c808c7dfbd38dc3aa33cb99c0e3425aad9",
+      "bytes": 19070,
+      "status": "passed"
+    },
+    {
+      "id": "sperling-partial",
+      "file": "psyc301-videos/clips/sperling-partial.mp4",
+      "duration": 5.0,
+      "width": 960,
+      "height": 600,
+      "sha256": "7d90f5338c43673bc172940f9d2459e69eba0e25a1894251de4a6faf9f0617a6",
+      "bytes": 29182,
+      "status": "passed"
+    },
+    {
+      "id": "sperling-delayed",
+      "file": "psyc301-videos/clips/sperling-delayed.mp4",
+      "duration": 5.0,
+      "width": 960,
+      "height": 600,
+      "sha256": "889c09bf42c6b02dcf7513d6860f279098f166c0b8c7ae55e4515a8801ef8a97",
+      "bytes": 29025,
+      "status": "passed"
+    },
+    {
+      "id": "brown-peterson",
+      "file": "psyc301-videos/clips/brown-peterson.mp4",
+      "duration": 8.0,
+      "width": 960,
+      "height": 600,
+      "sha256": "03a09cb1ee858c8e94a9fb33d8dfaacd57afd7233dd5cc8b468fb38bb1e4c083",
+      "bytes": 30162,
+      "status": "passed"
+    },
+    {
+      "id": "change-4",
+      "file": "psyc301-videos/clips/change-4.mp4",
+      "duration": 5.0,
+      "width": 960,
+      "height": 600,
+      "sha256": "60955978d730d9324fb5fb0a0b5a6fe2672364fc05d82f151ef5b8a21aaca9a3",
+      "bytes": 19032,
+      "status": "passed"
+    },
+    {
+      "id": "change-6",
+      "file": "psyc301-videos/clips/change-6.mp4",
+      "duration": 5.0,
+      "width": 960,
+      "height": 600,
+      "sha256": "a276117fbd52bfe52a0fcfa87cf82f33b666b34c5b6205ce2a34d95fc4703a9e",
+      "bytes": 19722,
+      "status": "passed"
+    },
+    {
+      "id": "conrad",
+      "file": "psyc301-videos/clips/conrad.mp4",
+      "duration": 9.0,
+      "width": 960,
+      "height": 600,
+      "sha256": "954d390317e5641535b65a79be246d523bc8833157c45ae4694bcf352a0a9b4a",
+      "bytes": 35035,
+      "status": "passed"
+    },
+    {
+      "id": "brooks",
+      "file": "psyc301-videos/clips/brooks.mp4",
+      "duration": 10.0,
+      "width": 960,
+      "height": 600,
+      "sha256": "e123555a45729837c3ed5a41e3607a86216a755748378c9191837fc47256b24a",
+      "bytes": 45464,
+      "status": "passed"
+    },
+    {
+      "id": "rotation",
+      "file": "psyc301-videos/clips/rotation.mp4",
+      "duration": 15.0,
+      "width": 960,
+      "height": 600,
+      "sha256": "64c16c8b9667c9efb54db0a5b89ff855ac616030636dfd783c5af33c68900f7f",
+      "bytes": 181904,
+      "status": "passed"
+    },
+    {
+      "id": "vogel",
+      "file": "psyc301-videos/clips/vogel.mp4",
+      "duration": 5.0,
+      "width": 960,
+      "height": 600,
+      "sha256": "329c921c8e4eb57e2d0d6ce0816c647e544231d629bc484a522de74c82ee3d76",
+      "bytes": 22722,
+      "status": "passed"
+    },
+    {
+      "id": "triangle",
+      "file": "psyc301-videos/clips/triangle.mp4",
+      "duration": 12.0,
+      "width": 960,
+      "height": 600,
+      "sha256": "82b52927a1768681842066e36dad39817eab15d8a2bfa87963c78c45e28936c5",
+      "bytes": 62935,
+      "status": "passed"
+    },
+    {
+      "id": "chain",
+      "file": "psyc301-videos/clips/chain.mp4",
+      "duration": 15.0,
+      "width": 960,
+      "height": 600,
+      "sha256": "9db84ae170ccc07f7ba041682bb94cceab9ef73cf27e410d2412b2b6d896f0cb",
+      "bytes": 196007,
+      "status": "passed"
+    },
+    {
+      "id": "candle",
+      "file": "psyc301-videos/clips/candle.mp4",
+      "duration": 12.0,
+      "width": 960,
+      "height": 600,
+      "sha256": "f15b2eca2382e0063a2f6d1bc8dcf3d77b4c02a265e5d129acf0b432a7afbd61",
+      "bytes": 62937,
+      "status": "passed"
+    },
+    {
+      "id": "two-strings",
+      "file": "psyc301-videos/clips/two-strings.mp4",
+      "duration": 12.0,
+      "width": 960,
+      "height": 600,
+      "sha256": "9b8af0e420f199215069c75495b9a8b397806793afe133dc01f962e9465388c3",
+      "bytes": 132070,
+      "status": "passed"
+    },
+    {
+      "id": "water-jugs",
+      "file": "psyc301-videos/clips/water-jugs.mp4",
+      "duration": 16.0,
+      "width": 960,
+      "height": 600,
+      "sha256": "4a5337fcb89df920788d1f5ef87707873e641117052b3cb1b694fd21d6c288e5",
+      "bytes": 73599,
+      "status": "passed"
+    },
+    {
+      "id": "hanoi",
+      "file": "psyc301-videos/clips/hanoi.mp4",
+      "duration": 16.0,
+      "width": 960,
+      "height": 600,
+      "sha256": "b1fed3aac916aa29b38f71ad9c406226a751a16b0805df388657cf795caa29dd",
+      "bytes": 85997,
+      "status": "passed"
+    },
+    {
+      "id": "checkerboard",
+      "file": "psyc301-videos/clips/checkerboard.mp4",
+      "duration": 12.0,
+      "width": 960,
+      "height": 600,
+      "sha256": "49526024816550b29a1ee6f9d1945a6426e33e6851fc722558623e331a4beab6",
+      "bytes": 47676,
+      "status": "passed"
+    },
+    {
+      "id": "jellybeans",
+      "file": "psyc301-videos/clips/jellybeans.mp4",
+      "duration": 10.0,
+      "width": 960,
+      "height": 600,
+      "sha256": "1eea2a91012234eedf1a18ff4e6670bbde4ea2217575b6bff400ce3f2edac248",
+      "bytes": 116557,
+      "status": "passed"
+    },
+    {
+      "id": "wason",
+      "file": "psyc301-videos/clips/wason.mp4",
+      "duration": 15.0,
+      "width": 960,
+      "height": 600,
+      "sha256": "6362efd242b275f9913c1b3247c1ecc8481321380f9fcd553c9ebcf9988e0549",
+      "bytes": 62110,
+      "status": "passed"
+    },
+    {
+      "id": "donders",
+      "file": "psyc301-videos/clips/donders.mp4",
+      "duration": 10.0,
+      "width": 960,
+      "height": 600,
+      "sha256": "b337d144e8ae6127e0b9130c7d0ae6dfb4213d5dc116ddc1b7c1f91123513cc7",
+      "bytes": 42686,
+      "status": "passed"
+    },
+    {
+      "id": "stroop",
+      "file": "psyc301-videos/clips/stroop.mp4",
+      "duration": 10.0,
+      "width": 960,
+      "height": 600,
+      "sha256": "46f06399177d80571b2b4d37c6090c8bf5f859391d95f23bdfa5dba6ef6e96df",
+      "bytes": 58365,
+      "status": "passed"
+    },
+    {
+      "id": "search-feature",
+      "file": "psyc301-videos/clips/search-feature.mp4",
+      "duration": 7.0,
+      "width": 960,
+      "height": 600,
+      "sha256": "8f4aa95af8e3b02df1d32cf56f29936dc3b5abeb67d98bc541ede17d888258a8",
+      "bytes": 28286,
+      "status": "passed"
+    },
+    {
+      "id": "search-conjunction",
+      "file": "psyc301-videos/clips/search-conjunction.mp4",
+      "duration": 7.0,
+      "width": 960,
+      "height": 600,
+      "sha256": "6fc64b511bc3709bade9d2c130b307020c277516ba5f80946cceb4c6bfe8239f",
+      "bytes": 29932,
+      "status": "passed"
+    },
+    {
+      "id": "posner",
+      "file": "psyc301-videos/clips/posner.mp4",
+      "duration": 9.0,
+      "width": 960,
+      "height": 600,
+      "sha256": "5549ad8093960351b8fcf8ad6a1ecb88de3889fccf6bc87c1a2a5f2ff633c73b",
+      "bytes": 31116,
+      "status": "passed"
+    },
+    {
+      "id": "egly",
+      "file": "psyc301-videos/clips/egly.mp4",
+      "duration": 12.0,
+      "width": 960,
+      "height": 600,
+      "sha256": "226d55f03d670b60f1d6e3ef9071400cf13b1d139313081cac609eedc851290b",
+      "bytes": 40270,
+      "status": "passed"
+    },
+    {
+      "id": "binding",
+      "file": "psyc301-videos/clips/binding.mp4",
+      "duration": 6.0,
+      "width": 960,
+      "height": 600,
+      "sha256": "724230d237f3f72d9722573098cec61f13d01e42954a6156a9666b7ff5c32aa5",
+      "bytes": 138873,
+      "status": "passed"
+    },
+    {
+      "id": "apparent",
+      "file": "psyc301-videos/clips/apparent.mp4",
+      "duration": 8.0,
+      "width": 960,
+      "height": 600,
+      "sha256": "a0d869ed027a5162608769d25d6bb5f134b187dbe83d363d6b3f6be53cc0fdc3",
+      "bytes": 43813,
+      "status": "passed"
+    },
+    {
+      "id": "muller",
+      "file": "psyc301-videos/clips/muller.mp4",
+      "duration": 8.0,
+      "width": 960,
+      "height": 600,
+      "sha256": "282f418d46d1b113053f7c0a5a4554ad478d190de53aca7611d67f72b0956604",
+      "bytes": 30750,
+      "status": "passed"
+    },
+    {
+      "id": "similarity",
+      "file": "psyc301-videos/clips/similarity.mp4",
+      "duration": 8.0,
+      "width": 960,
+      "height": 600,
+      "sha256": "23020f61c0ed05088f42bcbe47d5fc0d907e3adb07d501e01be4272fa1b6bea2",
+      "bytes": 59547,
+      "status": "passed"
+    },
+    {
+      "id": "word-superiority",
+      "file": "psyc301-videos/clips/word-superiority.mp4",
+      "duration": 12.0,
+      "width": 960,
+      "height": 600,
+      "sha256": "8aa67ff8f31767e5c8ce4659e92bf22b21301d959c7ccd83d15a4405e7f8b85f",
+      "bytes": 51105,
+      "status": "passed"
+    },
+    {
+      "id": "blue",
+      "file": "psyc301-videos/clips/blue.mp4",
+      "duration": 7.0,
+      "width": 960,
+      "height": 600,
+      "sha256": "73089124a44f4e337a4f1cd2b1d9eb903b82d36f4947088db4bd65ca785d5d4f",
+      "bytes": 26184,
+      "status": "passed"
+    },
+    {
+      "id": "lexical",
+      "file": "psyc301-videos/clips/lexical.mp4",
+      "duration": 10.0,
+      "width": 960,
+      "height": 600,
+      "sha256": "5614e57713311f0ce128308e5bf6bb29b84c21218922cfef31f2edd56b547b12",
+      "bytes": 38921,
+      "status": "passed"
+    },
+    {
+      "id": "apple-one",
+      "file": "ling406/visual-previews/clips/apple-one.mp4",
+      "duration": 9.0,
+      "width": 960,
+      "height": 600,
+      "sha256": "504b86051955a294c6f4bd93a06223fe68be3ac63a7645c3efec49bfc430a199",
+      "bytes": 103968,
+      "status": "passed"
+    },
+    {
+      "id": "apple-two",
+      "file": "ling406/visual-previews/clips/apple-two.mp4",
+      "duration": 9.0,
+      "width": 960,
+      "height": 600,
+      "sha256": "e288313a12e08f35da3e2a523f4cd1a286d891d46c9c91e273874a95984c5145",
+      "bytes": 107053,
+      "status": "passed"
+    },
+    {
+      "id": "original-2",
+      "file": "media/labs/topic-2.mp4",
+      "duration": 13.875,
+      "width": 300,
+      "height": 200,
+      "sha256": "6be7ca5d105b6925c3c5bc97ebc8884666d303d188d6bd59c9afe314b6051ddd",
+      "bytes": 4926906,
+      "status": "passed"
+    },
+    {
+      "id": "original-3",
+      "file": "media/labs/topic-3.mp4",
+      "duration": 52.437007,
+      "width": 720,
+      "height": 360,
+      "sha256": "40874c80bbe108c94fa275857891cb09e23c0e029049ada889094330122c9bab",
+      "bytes": 5204592,
+      "status": "passed"
+    }
+  ],
+  "briefExposureFrames": [
+    60,
+    61,
+    62
+  ],
+  "hanoiLegal": true
+}
