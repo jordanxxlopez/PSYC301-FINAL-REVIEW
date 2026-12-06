@@ -1,10 +1,10 @@
 'use strict';
 // Shared copy of the PSYC301 Study Studio: Module IV (the cumulative final) only.
-// No Goldstein test bank (its files are not in this copy), only Versions 25, 26 and 27 of the notes,
+// Includes the Goldstein test bank. Only Versions 25, 26 and 27 of the notes,
 // and a smaller set of tools. Progress is kept in this browser under its own storage keys.
 (() => {
  const VERSIONS = ['25', '26', '27'], DEFAULT = '27';
- const VIEWS = new Set(['home', 'module', 'quiz', 'm2first', 'm2bytopic', 'm2guide', 'm2review', 'm2core', 'm2experiments', 'm2videos', 'm2test', 'm2missed', 'm2coreExpanded', 'm2experimentsExpanded']);
+ const VIEWS = new Set(['home', 'module', 'quiz', 'm2first', 'm2bytopic', 'm2guide', 'm2review', 'm2core', 'm2experiments', 'm2videos', 'm2test', 'm2missed', 'm2testbank', 'm2coreExpanded', 'm2experimentsExpanded']);
  const inFourth = id => Boolean(window.PsycModule4?.has(Number(id)));
 
  // Every collection starts on Version 27; any other saved choice is moved back to an allowed one.

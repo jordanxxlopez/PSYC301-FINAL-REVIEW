@@ -1,7 +1,7 @@
 'use strict';
 (()=>{
  const KEY='psyc301-share-workspace-layout';
- let enabled=false;try{enabled=localStorage.getItem(KEY)==='modern'}catch{}
+ let enabled=false;try{enabled=localStorage.getItem(KEY)!=='original'}catch{}
  function update(){
   const root=document.getElementById('content');if(!root)return;
   // Module I, II and III workspaces and their opt-in slide practice.
